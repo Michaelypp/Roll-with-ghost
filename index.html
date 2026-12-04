@@ -25,11 +25,13 @@
   <p id="err"></p>
 </div>
 <script>
+  // 每次发布都会改这个版本号，让浏览器不要把旧的引擎文件和新的游戏数据混在一起
+  const V = "?v=02b895e472";
   const canvas = document.getElementById("game");
   const config = {
-    dataUrl: "Build/RollWithGhostWebGL.data.unityweb",
-    frameworkUrl: "Build/RollWithGhostWebGL.framework.js.unityweb",
-    codeUrl: "Build/RollWithGhostWebGL.wasm.unityweb",
+    dataUrl: "Build/RollWithGhostWebGL.data.unityweb" + V,
+    frameworkUrl: "Build/RollWithGhostWebGL.framework.js.unityweb" + V,
+    codeUrl: "Build/RollWithGhostWebGL.wasm.unityweb" + V,
     streamingAssetsUrl: "StreamingAssets",
     companyName: "Michael Pu Yang",
     productName: "Roll with Ghost",
@@ -37,7 +39,7 @@
     showBanner: (msg, type) => { if (type === "error") document.getElementById("err").textContent = msg; },
   };
   const s = document.createElement("script");
-  s.src = "Build/RollWithGhostWebGL.loader.js";
+  s.src = "Build/RollWithGhostWebGL.loader.js" + V;
   s.onload = () => {
     createUnityInstance(canvas, config, p => { document.getElementById("fill").style.width = (100 * p) + "%"; })
       .then(() => { document.getElementById("loading").style.display = "none"; canvas.focus(); })
