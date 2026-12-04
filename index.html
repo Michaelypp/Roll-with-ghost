@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Roll with Ghost</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #0b1013; color: #e4edf1; font: 16px/1.5 system-ui, sans-serif; overflow: hidden; }
+  #wrap { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center; }
+  canvas { width: 100vw; height: 56.25vw; max-height: 100vh; max-width: 177.78vh; display: block; background: #0b1013; }
+  #loading { position: fixed; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 18px; background: #0b1013; }
+  #loading h1 { margin: 0; font-size: 34px; letter-spacing: .08em; }
+  #loading p { margin: 0; color: #93a7b0; }
+  #bar { width: min(420px, 80vw); height: 8px; background: #26333a; border-radius: 4px; overflow: hidden; }
+  #fill { height: 100%; width: 0; background: #e8b64a; transition: width .2s; }
+  #err { color: #ff8a8a; max-width: 600px; text-align: center; }
+</style>
+</head>
+<body>
+<div id="wrap"><canvas id="game" tabindex="-1"></canvas></div>
+<div id="loading">
+  <h1>ROLL WITH GHOST</h1>
+  <div id="bar"><div id="fill"></div></div>
+  <p id="msg">Loading the table… about 30 MB, best on a desktop browser.</p>
+  <p id="err"></p>
+</div>
+<script>
+  const canvas = document.getElementById("game");
+  const config = {
+    dataUrl: "Build/RollWithGhostWebGL.data.unityweb",
+    frameworkUrl: "Build/RollWithGhostWebGL.framework.js.unityweb",
+    codeUrl: "Build/RollWithGhostWebGL.wasm.unityweb",
+    streamingAssetsUrl: "StreamingAssets",
+    companyName: "Michael Pu Yang",
+    productName: "Roll with Ghost",
+    productVersion: "0.4",
+    showBanner: (msg, type) => { if (type === "error") document.getElementById("err").textContent = msg; },
+  };
+  const s = document.createElement("script");
+  s.src = "Build/RollWithGhostWebGL.loader.js";
+  s.onload = () => {
+    createUnityInstance(canvas, config, p => { document.getElementById("fill").style.width = (100 * p) + "%"; })
+      .then(() => { document.getElementById("loading").style.display = "none"; canvas.focus(); })
+      .catch(m => { document.getElementById("err").textContent = m; document.getElementById("msg").textContent = "This browser couldn't start the game."; });
+  };
+  s.onerror = () => { document.getElementById("err").textContent = "Couldn't load the game files."; };
+  document.body.appendChild(s);
+</script>
+</body>
+</html>
