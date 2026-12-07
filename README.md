@@ -22,4 +22,6 @@ In 2,000 simulated games these two changes make the ghost end about one game in 
 
 ## Credits
 
-Fonts: Cinzel (Natanael Gama), IM Fell English (Igino Marini) and Inter (Rasmus Andersson), all under the SIL Open Font License 1.1.
+Fonts: Cinzel (Natanael Gama), IM Fell English (Igino Marini) and Alegreya (Juan Pablo del Peral, Huerta Tipográfica), all under the SIL Open Font License 1.1.
+
+Music and sound effects: synthesized for this game by Michael Pu Yang.
