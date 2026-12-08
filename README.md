@@ -11,12 +11,15 @@ Designed and illustrated by Michael Pu Yang as a tabletop game (2023), rebuilt a
 - The ghost must answer one question truthfully; everything else it says may be a lie
 - If the ghost's cup is ever the highest, it takes every soul
 
+Keyboard: Space presses the highlighted button, Esc skips or cancels, M mutes.
+
 This repository holds the WebGL build only.
 
 ## Rules in this version
 
 - **Number 5** is a blind swap: pick one hidden die in each of two other players' cups and swap them, as the card art shows.
 - **Master Cheater**: if you rolled a 1 this round, one of your 1s counts as 6, as the card text says.
+- **Guardian** stops changes, not looks: a guarded cup can still be looked into with Numbers 1, 3 and 4, but nobody can swap or reroll its dice.
 
 In 2,000 simulated games these two changes make the ghost end about one game in three (it was one in ten), and even out the psychic cards.
 
