@@ -10,8 +10,11 @@ Designed and illustrated by Michael Pu Yang as a tabletop game (2023), rebuilt a
 - Fate cards 1–5 are played with everyone else's eyes closed
 - The ghost must answer one question truthfully; everything else it says may be a lie
 - If the ghost's cup is ever the highest, it takes every soul
+- **The Pact** (optional mode): the three gamblers share three flames for six rounds. Each round everyone makes a public promise, then secretly shares or steals. A lone thief earns a key and one coin from a paid pot; two or more thieves, or a ghost win, cost a flame. Lose all three and everyone loses. Survive and you all escape, unless someone holds two keys and a clear gold lead and decides to leave alone.
+- Eight sculpted spirit miniatures, one for each psychic card. Browse them in the spirit gallery
+- A table journal keeps every round's events
 
-Keyboard: Space presses the highlighted button, Esc skips or cancels, M mutes.
+Keyboard: Space presses the highlighted button, Esc skips or cancels, 1–5 pick a die, G opens the spirits, J the journal, M mutes.
 
 This repository holds the WebGL build only.
 
