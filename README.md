@@ -8,18 +8,32 @@ Designed and illustrated by Michael Pu Yang as a tabletop game (2023), rebuilt a
 
 This repository hosts the single-player WebGL build. You sit across from two computer-controlled gamblers and the ghost. A desktop browser is recommended.
 
-Click the cup on the opening screen to roll five dice. **How to play** lets you try both secret votes on the same pot and see who gets the gold. Practice leaves your record untouched.
+Click the cup on the opening screen to roll five dice. For a quick practice hand, choose **How to play** and **Watch Dmitri**. Click **Flip** to change his secret vote. Try sharing or stealing on that same hand to compare the results. Practice leaves your record untouched.
 
 ## Play the Pact
 
 Three gamblers share three flames. Keep at least one burning for six rounds to escape together.
 
-1. Make a public promise, then secretly choose **Share** or **Steal**. You can change your mind.
-2. If exactly one player steals and a gambler wins gold, the thief earns a key and takes one coin from the winner. A thief who wins the pot keeps it and gets the key.
+1. Make a public promise, then secretly choose **Share**, **Steal** or, from round 3, **Watch**. You can change your mind.
+2. If exactly one player steals and a gambler wins gold, the thief takes one coin from the winner. A thief who wins the pot keeps it all. A successful theft also puts one key up for grabs. It goes to the thief unless someone catches them.
 3. If the ghost wins or two or more players steal, one flame goes out. Even if both happen, you only lose one flame. Lose the last flame and the ghost wins the game.
 4. At dawn, a gambler with at least two keys and more gold than either rival can save everyone or lock the others inside. Otherwise, everyone escapes.
 
-**Raise the lantern.** Once a flame goes out, look for a rival offering to raise the lantern in rounds 2–5. Join them to promise a share. If a gambler wins gold and nobody steals, the table gets one flame back. Two players raising the lantern spend the table's only attempt, even if someone breaks their promise. An unanswered offer costs nothing.
+### Watch a rival
+
+Vera has the most gold and one key. She promises to share. Do you trust her with the last key she needs?
+
+In rounds 3–6 you can spend your one **Watch** on a rival who promised to share this round. Watching counts as sharing. Everyone finds out who watched whom at the reveal.
+
+- Catch the only successful thief and you take this round's key. The thief keeps the gold.
+- If both rivals catch the same thief, the new key shatters. Everyone keeps their earlier keys.
+- If your target keeps their word or no key is awarded, you still spend your Watch. A rival who openly calls for the pot cannot be watched.
+
+**Read the table** shows who kept a promise to share (**Kept**), broke it (**Broke**) or openly called for the pot (**Open**). The computer players commit to their actions before your secret vote. Watch outcomes count toward the final door decision, even on the last round.
+
+### Raise the lantern
+
+Once a flame goes out, look for a rival offering to raise the lantern in rounds 2–5. Join them to promise a share. If a gambler wins gold and nobody steals, the table gets one flame back. Two players raising the lantern spend the table's only attempt, even if someone breaks their promise. Catching a thief with Watch still costs the table that chance. An unanswered offer costs nothing.
 
 ## Classic
 
