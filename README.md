@@ -1,6 +1,6 @@
 # Roll with Ghost
 
-The ghost grins. “I’ll roll 18 or more.” Do you believe him?
+Vera smiles. “I’ll share.” You caught her stealing last round. Do you believe her this time?
 
 Designed and illustrated by Michael Pu Yang as a tabletop game (2023), rebuilt as a 3D game in Unity 6.
 
@@ -8,25 +8,17 @@ Designed and illustrated by Michael Pu Yang as a tabletop game (2023), rebuilt a
 
 This repository hosts the single-player WebGL build. A desktop browser is recommended.
 
-## Quick duel
-
-Pick the gold **Quick duel** button. The ghost predicts whether five dice will total **18 or more** or **under 18**. Watch his eyes, then choose **Trust him** or **Call bluff**.
-
-Read him correctly and you earn a star. Miss and he takes it. First to three wins, so a duel lasts three to five rolls. Click **Play again** to keep your streak going. His wink gets quicker as you win. Returning to the main menu clears the streak and win count.
-
-## Practice
-
-Click the cup on the opening screen to roll five dice. For a quick practice hand, choose **How to play** and **Watch Dmitri**. Click **Flip** to change his secret vote. Try sharing or stealing on that same hand to compare the results. Practice leaves your record untouched.
-
 ## Play the Pact
+
+Pick the gold **Play the Pact** button. Swap your 1 for the ghost’s 6 to turn a 16–20 loss into a 21–15 win. Vera and Dmitri both promise to share. Will you?
+
+Three cards flip. A crossed-out promise shows who changed their mind. When the last card lands, see who got the gold, who got a key and whether the team lost a life. Click the cards to skip the animation.
 
 **Candles are team lives.** Keep one burning through round six. **Keys let you choose a solo escape** if you have at least two and finish ahead of both rivals in gold.
 
-On your first visit, swap your 1 for the ghost’s 6. You turn a 16–20 loss into a 21–15 win. Vera and Dmitri both promise to share. Will you?
-
 This opening counts as round one. Round two gives you the first move with a fresh roll and **Ghost Trade**. Check the totals before you swap, pick your own dice, or keep your hand. The remaining cards are dealt normally.
 
-**Skip intro** starts a regular six-round game. To play the guided opening again, choose **How to play → Play guided hand**. The first visit setting is saved locally.
+**Skip intro** starts a regular six-round game. To play the guided opening again, choose **How to play → Play guided hand**. The first visit setting is saved locally. At the end, **Play again** deals a fresh game at the same table. **Main menu** takes you back to the other modes.
 
 ### After the opening
 
@@ -56,6 +48,16 @@ In rounds 3–6 you can spend your one **Watch** on a rival who promised to shar
 ### Raise the lantern
 
 Once a flame goes out, look for a rival offering to raise the lantern in rounds 2–5. Join them to promise a share. If a gambler wins gold and nobody steals, the table gets one flame back. Two players raising the lantern spend the table's only attempt, even if someone breaks their promise. Catching a thief with Watch still costs the table that chance. An unanswered offer costs nothing.
+
+## Quick duel
+
+Choose **Quick duel** for a short game. The ghost predicts whether five dice will total **18 or more** or **under 18**. Watch his eyes, then choose **Trust him** or **Call bluff**.
+
+Read him correctly and you earn a star. Miss and he takes it. First to three wins, so a duel lasts three to five rolls. Click **Play again** to keep your streak going. His wink gets quicker as you win. Returning to the main menu clears the streak and win count.
+
+## Practice
+
+Click the cup on the opening screen to roll five dice. For a quick practice hand, choose **How to play** and **Watch Dmitri**. Click **Flip** to change his secret vote. Try sharing or stealing on that same hand to compare the results. Practice leaves your record untouched.
 
 ## Classic
 
