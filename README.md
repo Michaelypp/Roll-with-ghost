@@ -69,6 +69,8 @@ The gold button shows what your Fate card can do. Ask the ghost one question for
 
 Press **Space** to confirm the highlighted choice, **Esc** to skip or cancel, and **1–5** to select a die. **G** opens the gallery of eight sculpted spirits, **J** opens the round journal during play, and **M** toggles sound.
 
+In the gallery, pick **Pretender** and drag to turn the figure. His interlocking triangular teeth now trace the crescent grin in the original card art. Tilt the figure to peek inside his book.
+
 ## Rules in this version
 
 - **Number 5** lets you swap one hidden die from each of two other players' cups without seeing either value.
