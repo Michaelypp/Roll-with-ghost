@@ -1,23 +1,37 @@
 # Roll with Ghost
 
-Three gamblers, one ghost, twenty-one gold coins. A hidden-information dice game about cheating your friends just enough to beat the house.
+The ghost grins. “I’ll roll 18 or more.” Do you believe him?
 
 Designed and illustrated by Michael Pu Yang as a tabletop game (2023), rebuilt as a 3D game in Unity 6.
 
 [**Play Roll with Ghost in your browser**](https://michaelypp.github.io/Roll-with-ghost/)
 
-This repository hosts the single-player WebGL build. You sit across from two computer-controlled gamblers and the ghost. A desktop browser is recommended.
+This repository hosts the single-player WebGL build. A desktop browser is recommended.
+
+## Quick duel
+
+Pick the gold **Quick duel** button. The ghost predicts whether five dice will total **18 or more** or **under 18**. Watch his eyes, then choose **Trust him** or **Call bluff**.
+
+Read him correctly and you earn a star. Miss and he takes it. First to three wins, so a duel lasts three to five rolls. Click **Play again** to keep your streak going. His wink gets quicker as you win. Returning to the main menu clears the streak and win count.
+
+## Practice
 
 Click the cup on the opening screen to roll five dice. For a quick practice hand, choose **How to play** and **Watch Dmitri**. Click **Flip** to change his secret vote. Try sharing or stealing on that same hand to compare the results. Practice leaves your record untouched.
 
 ## Play the Pact
 
-Three gamblers share three flames. Keep at least one burning for six rounds to escape together.
+Join Vera and Dmitri, two computer-controlled gamblers. Keep at least one of your three flames burning for six rounds to escape together.
 
 1. Make a public promise, then secretly choose **Share**, **Steal** or, from round 3, **Watch**. You can change your mind.
 2. If exactly one player steals and a gambler wins gold, the thief takes one coin from the winner. A thief who wins the pot keeps it all. A successful theft also puts one key up for grabs. It goes to the thief unless someone catches them.
 3. If the ghost wins or two or more players steal, one flame goes out. Even if both happen, you only lose one flame. Lose the last flame and the ghost wins the game.
 4. At dawn, a gambler with at least two keys and more gold than either rival can save everyone or lock the others inside. Otherwise, everyone escapes.
+
+### Offer a hidden die
+
+An opponent promises a 4 or better. **Dice deal** shows which die you would give up in return, the middle value of your five when sorted. Trust the offer, walk away, or choose **Offer instead**. You can send a 6 to help or slip them a 1. The other player can decline.
+
+Only one exchange can go through each round. Each player can send one accepted offer per game. Receiving a die costs no offer. Guarded cups cannot trade.
 
 ### Watch a rival
 
