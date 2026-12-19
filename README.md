@@ -20,7 +20,15 @@ Click the cup on the opening screen to roll five dice. For a quick practice hand
 
 ## Play the Pact
 
-Join Vera and Dmitri, two computer-controlled gamblers. Keep at least one of your three flames burning for six rounds to escape together.
+**Candles are team lives.** Keep one burning through round six. **Keys let you choose a solo escape** if you have at least two and finish ahead of both rivals in gold.
+
+On your first visit, swap your 1 for the ghost’s 6. You turn a 16–20 loss into a 21–15 win. Vera and Dmitri both promise to share. Will you?
+
+This opening counts as round one. Round two gives you the first move with a fresh roll and **Ghost Trade**. Check the totals before you swap, pick your own dice, or keep your hand. The remaining cards are dealt normally.
+
+**Skip intro** starts a regular six-round game. To play the guided opening again, choose **How to play → Play guided hand**. The first visit setting is saved locally.
+
+### After the opening
 
 1. Make a public promise, then secretly choose **Share**, **Steal** or, from round 3, **Watch**. You can change your mind.
 2. If exactly one player steals and a gambler wins gold, the thief takes one coin from the winner. A thief who wins the pot keeps it all. A successful theft also puts one key up for grabs. It goes to the thief unless someone catches them.
@@ -29,7 +37,7 @@ Join Vera and Dmitri, two computer-controlled gamblers. Keep at least one of you
 
 ### Offer a hidden die
 
-An opponent promises a 4 or better. **Dice deal** shows which die you would give up in return, the middle value of your five when sorted. Trust the offer, walk away, or choose **Offer instead**. You can send a 6 to help or slip them a 1. The other player can decline.
+An opponent promises a 4 or better. **More → Dice deal** shows which die you would give up in return, the middle value of your five when sorted. Trust the offer, walk away, or choose **Offer instead**. You can send a 6 to help or slip them a 1. The other player can decline.
 
 Only one exchange can go through each round. Each player can send one accepted offer per game. Receiving a die costs no offer. Guarded cups cannot trade.
 
@@ -55,7 +63,7 @@ In Classic, the ghost takes every soul if it wins a round, including a tie for f
 
 ## At the table
 
-Play your numbered Fate card while the others have their eyes closed. Ask the ghost one question for a truthful answer. Save your spirit's power for the right moment. You can use it once per game.
+The gold button shows what your Fate card can do. Ask the ghost one question for a truthful answer. In the Pact, open **More** for optional plays, including your once-per-game spirit power.
 
 Press **Space** to confirm the highlighted choice, **Esc** to skip or cancel, and **1–5** to select a die. **G** opens the gallery of eight sculpted spirits, **J** opens the round journal during play, and **M** toggles sound.
 
