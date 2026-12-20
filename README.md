@@ -16,6 +16,8 @@ Three cards flip. A crossed-out promise shows who changed their mind. When the l
 
 **Candles are team lives.** Keep one burning through round six. **Keys let you choose a solo escape** if you have at least two and finish ahead of both rivals in gold.
 
+When the table glows red and the ghost leans in, you’re down to your **last candle**. Watch for a little flame on the cards after the reveal. It marks who saved the table or helped light the lantern.
+
 This opening counts as round one. Round two gives you the first move with a fresh roll and **Ghost Trade**. Check the totals before you swap, pick your own dice, or keep your hand. The remaining cards are dealt normally.
 
 **Skip intro** starts a regular six-round game. To play the guided opening again, choose **How to play → Play guided hand**. The first visit setting is saved locally. At the end, **Play again** deals a fresh game at the same table. **Main menu** takes you back to the other modes.
