@@ -24,7 +24,7 @@ This opening counts as round one. Round two gives you the first move with a fres
 
 ### After the opening
 
-1. Make a public promise, then secretly choose **Share**, **Steal** or, from round 3, **Watch**. You can change your mind.
+1. Make a public promise, then secretly choose **Share**, **Steal** or **Watch** when available. You can change your mind.
 2. If exactly one player steals and a gambler wins gold, the thief takes one coin from the winner. A thief who wins the pot keeps it all. A successful theft also puts one key up for grabs. It goes to the thief unless someone catches them.
 3. If the ghost wins or two or more players steal, one flame goes out. Even if both happen, you only lose one flame. Lose the last flame and the ghost wins the game.
 4. At dawn, a gambler with at least two keys and more gold than either rival can save everyone or lock the others inside. Otherwise, everyone escapes.
@@ -39,11 +39,13 @@ Only one exchange can go through each round. Each player can send one accepted o
 
 Vera has the most gold and one key. She promises to share. Do you trust her with the last key she needs?
 
-In rounds 3–6 you can spend your one **Watch** on a rival who promised to share this round. Watching counts as sharing. Everyone finds out who watched whom at the reveal.
+**Did someone take your gold?** On the very next round, look for the purple eye. You can watch that thief even in round 2, even if they openly say they’ll steal. If they steal alone again and the pot pays, you get their new key. The gold stays with them.
+
+You have **one Watch per game**. In rounds 3–6 you can also watch a rival who promised to share this round. Watching counts as sharing. Everyone finds out who watched whom at the reveal.
 
 - Catch the only successful thief and you take this round's key. The thief keeps the gold.
 - If both rivals catch the same thief, the new key shatters. Everyone keeps their earlier keys.
-- If your target keeps their word or no key is awarded, you still spend your Watch. A rival who openly calls for the pot cannot be watched.
+- If your target backs off or no key is awarded, you still spend your Watch. Pass up payback and you keep your Watch for later.
 
 **Read the table** shows who kept a promise to share (**Kept**), broke it (**Broke**) or openly called for the pot (**Open**). The computer players commit to their actions before your secret vote. Watch outcomes count toward the final door decision, even on the last round.
 
