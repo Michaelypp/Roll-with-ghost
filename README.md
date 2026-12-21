@@ -8,6 +8,16 @@ Designed and illustrated by Michael Pu Yang as a tabletop game (2023), rebuilt a
 
 This repository hosts the single-player WebGL build. A desktop browser is recommended.
 
+## Last Call
+
+Take a seat across from two rivals. Click your cup to roll. You have two candles and three rounds.
+
+* **Share** adds your dice to the table. The ghost wants at least **32** each round.
+* **Steal** keeps your dice off the table. If the other two cover 32, you get a key. If the table falls short, a candle goes out and nobody gets a key. Two thieves always fall short.
+* **Knock** to promise you'll share. You can still lie. Point at a rival to put them on the spot. The cards flip together.
+
+Lose both candles and the ghost wins. Survive three rounds and everyone escapes, unless a player with two keys decides to leave alone.
+
 ## Play the Pact
 
 Pick the gold **Play the Pact** button. Swap your 1 for the ghost’s 6 to turn a 16–20 loss into a 21–15 win. Vera and Dmitri both promise to share. Will you?
